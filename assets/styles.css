@@ -24,7 +24,7 @@ button { font:inherit; }
   height:50px;
   place-items:center;
   padding:0;
-  border:1px solid #8a72c6;
+  border:0;
   border-radius:14px;
   background:#5f41b0;
   color:#fff;
@@ -38,7 +38,7 @@ button { font:inherit; }
 .back-to-top:hover { transform:translateY(-2px); background:#7456c4; box-shadow:0 11px 28px #08060d99; }
 .back-to-top:focus-visible { outline:3px solid #e1d5ff; outline-offset:3px; }
 
-.site-header { position:sticky; top:0; z-index:20; background:#17151c; color:white; border-bottom:1px solid #ffffff16; }
+.site-header { position:sticky; top:0; z-index:20; background:#17151c; color:white; border-bottom:0; }
 .header-inner { width:min(1240px,calc(100% - 48px)); height:76px; margin:auto; display:flex; align-items:center; justify-content:space-between; gap:24px; }
 .brand { display:inline-flex; align-items:center; gap:11px; min-width:0; }
 .brand picture,.brand img { display:block; width:42px; height:42px; border-radius:10px; }
@@ -75,12 +75,12 @@ button { font:inherit; }
 .menu-toggle span { width:100%; height:2px; background:#eee8f9; }
 
 .hero { width:100%; margin:0; padding:80px 0 0; border-radius:0; color:white; background:linear-gradient(130deg, #17151c,#292137 58%,#5f41b0); overflow:hidden; position:relative; }
-.hero-content.wrap { min-height:410px; display:grid; grid-template-columns:1.1fr .9fr; align-items:center; gap:20px; }
+.hero-content.wrap { width:min(1400px,calc(100% - 48px)); min-height:560px; display:grid; grid-template-columns:1fr 1fr; align-items:start; gap:20px; }
 .eyebrow,.kicker { margin:0 0 10px; font-size:10px; font-weight:800; letter-spacing:.15em; }
 .eyebrow { color:#c9baff; }
 .hero h1 { margin:0; font-size:clamp(45px,5.6vw,72px); letter-spacing:-.055em; line-height:1.04; font-weight:650; }
 .hero h1 em { font-style:normal; color:#d0c2f8; }
-.hero-intro { max-width:590px; margin:22px 0 26px; color:#e3deef; font-size:15px; line-height:1.7; }
+.hero-intro { max-width:550px; margin:22px 0 26px; color:#e3deef; font-size:15px; line-height:1.7; }
 .hero-actions { display:flex; flex-wrap:wrap; gap:10px; }
 .button { display:inline-flex; align-items:center; justify-content:center; gap:18px; min-height:42px; padding:11px 16px; border-radius:8px; font-size:12px; font-weight:700; transition:transform .2s,background .2s; }
 .button:hover { transform:translateY(-2px); }
@@ -277,6 +277,9 @@ code { border-radius:4px; background:#292438; color:#dbcaff; padding:2px 4px; fo
   .tutorials { flex-wrap:wrap; }
   .tutorial-button { margin-left:74px; }
 }
+@media (max-width:1020px) {
+  .hero-content.wrap { width:min(1240px,calc(100% - 48px)); min-height:0; grid-template-columns:1fr; }
+}
 @media (max-width:800px) {
   html { scroll-padding-top:76px; }
   .wrap { width:calc(100% - 32px); }
@@ -296,7 +299,7 @@ code { border-radius:4px; background:#292438; color:#dbcaff; padding:2px 4px; fo
   .primary-nav a:not(.nav-button) { padding:12px 4px; border-bottom:1px solid #ffffff20; }
   .nav-button { margin-top:12px; text-align:center; }
   .hero { padding:37px 0 0; }
-  .hero-content.wrap { min-height:0; grid-template-columns:1fr; }
+  .hero-content.wrap { width:calc(100% - 32px); min-height:0; grid-template-columns:1fr; }
   .hero h1 { font-size:44px; }
   .hero-intro { font-size:13px; margin:16px 0 20px; }
   .hero-meta { margin-top:20px; }
