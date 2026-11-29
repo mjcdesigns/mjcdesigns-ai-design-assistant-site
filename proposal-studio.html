@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#17151c">
+  <meta name="description" content="MJC Designs AI Proposal Studio is a focused prompt and proposal tool for Bricks Builder, with private previews and review before applying.">
+  <title>MJC Designs AI Proposal Studio · Coming Soon</title>
+  <link rel="icon" type="image/svg+xml" href="assets/brand-icon.svg">
+  <link rel="stylesheet" href="assets/styles.css?v=proposal-studio-preview-1">
+  <link rel="stylesheet" href="assets/proposal-studio.css?v=1">
+  <script src="assets/site.js" defer></script>
+</head>
+<body class="proposal-studio-page">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html#top" aria-label="MJC Designs AI home">
+        <picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/brand-icon.svg"><img src="assets/mjc-designs-ai-icon-animated.gif" alt="" width="42" height="42"></picture>
+        <span><strong>MJC Designs <span class="brand-ai">AI</span></strong><small>PROPOSAL STUDIO FOR BRICKS</small></span>
+      </a>
+      <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="primary-nav"><span></span><span></span><span></span></button>
+      <nav id="primary-nav" class="primary-nav" aria-label="Main navigation">
+        <a href="index.html#about">About</a><a class="nav-current" href="proposal-studio.html" aria-current="page">Proposal Studio</a>
+        <details class="nav-dropdown"><summary>Explore</summary><div class="nav-dropdown-menu"><a href="index.html#workspaces">Workspaces</a><a href="index.html#color-themes">Color themes</a><a href="index.html#screenshots">Workspace screenshots</a><a href="index.html#quick-start">Quick start</a></div></details>
+        <details class="nav-dropdown"><summary>Features</summary><div class="nav-dropdown-menu"><a href="index.html#page-seo">Page SEO</a><a href="index.html#style-manager">Style Manager</a><a href="index.html#design-templates">Design Templates Manager</a><a href="index.html#capabilities">Capabilities</a></div></details>
+        <details class="nav-dropdown"><summary>Learn</summary><div class="nav-dropdown-menu"><a href="index.html#tutorials">Tutorials</a><a href="index.html#history">Version history</a><a href="index.html#faq">FAQ</a></div></details>
+        <a class="nav-button" href="https://wordpress.org/plugins/mjcdesigns-ai-design-assistant-bricks/" target="_blank" rel="noopener noreferrer">Design Assistant <span aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero proposal-hero" id="top">
+      <div class="hero-content wrap">
+        <div class="hero-copy">
+          <p class="eyebrow">MJC DESIGNS · BRICKS BUILDER</p>
+          <div class="proposal-status" role="note" aria-label="Coming soon, plugin review in progress">
+            <span class="proposal-status-label">Coming soon</span>
+            <span>Version 1.0.0 is currently under WordPress.org review. Public availability details will be added after the review is complete.</span>
+          </div>
+          <h1>Make a proposal.<br><em>Review every change.</em></h1>
+          <p class="hero-intro">A focused AI proposal tool for Bricks Builder. Describe a design, inspect a private preview and its recorded changes, then decide whether to apply it.</p>
+          <div class="hero-actions"><a class="button button-primary" href="#workflow">See how it works <span aria-hidden="true">↓</span></a><a class="button button-secondary" href="#screenshots">View screenshots <span aria-hidden="true">↓</span></a></div>
+          <div class="hero-meta"><span class="version-pill">VERSION 1.0.0 · COMING SOON</span><span>Free &amp; open source</span></div>
+        </div>
+        <div class="proposal-hero-visual" aria-hidden="true">
+          <div class="hero-halo"></div>
+          <div class="proposal-hero-card"><span class="card-icon">✦</span><span class="proposal-hero-card-label">YOUR DESIGN REQUEST</span><strong>Review before applying</strong><div class="proposal-hero-flow"><span>Prompt</span><b>→</b><span>Preview</span><b>→</b><span>Choose</span></div><div class="proposal-hero-check"><span>✓</span> Saved page stays unchanged until Apply</div></div>
+          <span class="proposal-sparkle">✦</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap proposal-intro-grid" aria-label="About Proposal Studio">
+      <article class="card proposal-intro-main">
+        <p class="kicker">A REVIEW-FIRST BRICKS WORKFLOW</p>
+        <h2>From saved page to considered change.</h2>
+        <p>Capture the latest saved Bricks design, explain what you want to change, and let AI prepare a proposal. Proposal Studio creates a private preview so you can inspect the result and compare the actual element changes before choosing what happens next.</p>
+      </article>
+      <article class="card proposal-intro-side">
+        <span class="card-icon" aria-hidden="true">▣</span>
+        <h2>Built for the editor.</h2>
+        <p>Works with native registered Bricks elements and controls. It does not generate arbitrary PHP, JavaScript, Custom CSS, or custom attributes.</p>
+      </article>
+    </section>
+
+    <section class="wrap section-block" id="workflow" aria-labelledby="workflow-title">
+      <div class="section-title"><div><p class="kicker">HOW IT WORKS</p><h2 id="workflow-title">A proposal you can inspect.</h2><p>Generation prepares a reviewable design. You stay in control of applying it.</p></div></div>
+      <ol class="proposal-workflow-grid">
+        <li class="card"><span class="proposal-step-number">01</span><h3>Capture the saved page</h3><p>Capture reads the latest version saved in WordPress. Unsaved Bricks editor changes are not included.</p></li>
+        <li class="card"><span class="proposal-step-number">02</span><h3>Describe the design</h3><p>Choose a configured model, enter your request, and optionally attach one reference image for visual guidance.</p></li>
+        <li class="card"><span class="proposal-step-number">03</span><h3>Review the preview</h3><p>Open a private preview and use Change Review to examine the recorded additions, removals, edits, moves, and reorders.</p></li>
+        <li class="card"><span class="proposal-step-number">04</span><h3>Choose what happens</h3><p>Apply or reject after reviewing. After applying, refresh Bricks yourself to load the saved result.</p></li>
+      </ol>
+      <p class="proposal-note"><strong>Generating does not edit the saved page.</strong> Applying is a separate, confirmed action. When the saved design changes before apply, Proposal Studio checks for that mismatch and asks how you want to continue.</p>
+    </section>
+
+    <section class="wrap section-block" aria-labelledby="proposal-features-title">
+      <div class="section-title"><div><p class="kicker">MADE FOR CAREFUL ITERATION</p><h2 id="proposal-features-title">Useful context. Clear safeguards.</h2><p>Tools that help you understand a proposal before it reaches the saved design.</p></div></div>
+      <div class="proposal-feature-grid">
+        <article class="card"><span class="card-icon" aria-hidden="true">⌕</span><h3>See what changed</h3><p>Change Review compares the saved source snapshot with the proposed design. Filter changes by category and expand grouped setting details.</p></article>
+        <article class="card"><span class="card-icon" aria-hidden="true">▧</span><h3>Preview privately</h3><p>The temporary preview is available to its signed-in creator while they can edit the source. It expires after one hour.</p></article>
+        <article class="card"><span class="card-icon" aria-hidden="true">↶</span><h3>Recover after apply</h3><p>A recovery copy is kept for up to 30 days. One-time restore is available while the saved page still matches the applied result.</p></article>
+        <article class="card"><span class="card-icon" aria-hidden="true">◈</span><h3>Use a reference image</h3><p>Attach one JPG, PNG, or WebP image up to 5 MB with an image-capable model. It guides the design and is not added to the Media Library or page.</p></article>
+        <article class="card"><span class="card-icon" aria-hidden="true">✧</span><h3>Keep your workspace</h3><p>Move and resize the panel, detach the prompt area, and choose from six themes saved to your WordPress account.</p></article>
+        <article class="card"><span class="card-icon" aria-hidden="true">◉</span><h3>See provider usage</h3><p>Usage details come from the selected provider. They show reported tokens, not an estimate of your bill.</p></article>
+      </div>
+    </section>
+
+    <section class="wrap section-block proposal-gallery-section" id="screenshots" aria-labelledby="screenshots-title">
+      <div class="section-title"><div><p class="kicker">OFFICIAL PLUGIN SCREENSHOTS</p><h2 id="screenshots-title">Explore Proposal Studio.</h2><p>Browse the current interface. Select an image to enlarge it and step through the screenshots.</p></div></div>
+      <div class="screenshot-group" data-gallery="proposal-studio">
+        <div class="screenshot-group-head"><div><h3>Proposal Studio</h3><p>Version 1.0.0 · 14 screenshots</p></div><div class="screenshot-controls"><span class="screenshot-position" aria-live="polite">1 / 14</span><button class="screenshot-prev" type="button" aria-label="Previous Proposal Studio screenshot" aria-controls="gallery-proposal-studio">‹</button><button class="screenshot-next" type="button" aria-label="Next Proposal Studio screenshot" aria-controls="gallery-proposal-studio">›</button></div></div>
+        <div class="screenshot-track" id="gallery-proposal-studio" role="region" aria-label="Proposal Studio screenshots" tabindex="0">
+          <figure class="screenshot-card card"><button class="screenshot-open" type="button" aria-label="Enlarge screenshot 1: Applied proposal preview and recovery actions"><img src="assets/proposal-studio/screenshot-1.png" alt="Applied proposal preview with recovery actions" loading="lazy" decoding="async"></button><figcaption><span>01 / 14</span><strong>Applied proposal and recovery actions</strong></figcaption></figure>
+          <figure class="screenshot-card card"><button class="screenshot-open" type="button" aria-label="Enlarge screenshot 2: Activity and prompt area"><img src="assets/proposal-studio/screenshot-2.png" alt="Proposal Studio Activity and detached prompt area" loading="lazy" decoding="async"></button><figcaption><span>02 / 14</span><strong>Activity and prompt area</strong></figcaption></figure>
+          <figure class="screenshot-card card"><button class="screenshot-open" type="button" aria-label="Enlarge screenshot 3: Confirm generation"><img src="assets/proposal-studio/screenshot-3.png" alt="Confirmation before generating a proposal" loading="lazy" decoding="async"></button><figcaption><span>03 / 14</span><strong>Confirm before generating</strong></figcaption></figure>
+          <figure class="screenshot-card card"><button class="screenshot-open" type="button" aria-label="Enlarge screenshot 4: Review actual element changes"><img src="assets/proposal-studio/screenshot-4.png" alt="Change Review showing actual element changes and before-and-after settings" loading="lazy" decoding="async"></button><figcaption><span>04 / 14</span><strong>Review actual element changes</strong></figcaption></figure>
+          <figure class="screenshot-card card"><button class="screenshot-open" type="button" aria-label="Enlarge screenshot 5: Confirm proposal rejection"><img src="assets/proposal-studio/screenshot-5.png" alt="Confirmation before rejecting a proposal" loading="lazy" decoding="async"></button><figcaption><span>05 / 14</span><strong>Confirm before rejecting</strong></figcaption></figure>
+          <figure class="screenshot-card card"><button class="screenshot-open" type="button" aria-label="Enlarge screenshot 6: Confirm proposal apply"><img src="assets/proposal-studio/screenshot-6.png" alt="Confirmation before applying a proposal" loading="lazy" decoding="async"></button><figcaption><span>06 / 14</span><strong>Confirm before applying</strong></figcaption></figure>
+          <figure class="screenshot-card card"><button class="screenshot-open" type="button" aria-label="Enlarge screenshot 7: Launch Proposal Studio from Bricks"><img src="assets/proposal-studio/screenshot-7.png" alt="Proposal Studio launcher in the Bricks editor" loading="lazy" decoding="async"></button><figcaption><span>07 / 14</span><strong>Launch from the Bricks editor</strong></figcaption></figure>
+          <figure class="screenshot-card card"><button class="screenshot-open" type="button" aria-label="Enlarge screenshot 8: Ocean Blue theme"><img src="assets/proposal-studio/screenshot-8.png" alt="Proposal Studio Ocean Blue theme" loading="lazy" decoding="async"></button><figcaption><span>08 / 14</span><strong>Ocean Blue theme</strong></figcaption></figure>
+          <figure class="screenshot-card card"><button class="screenshot-open" type="button" aria-label="Enlarge screenshot 9: Forest Green theme"><img src="assets/proposal-studio/screenshot-9.png" alt="Proposal Studio Forest Green theme" loading="lazy" decoding="async"></button><figcaption><span>09 / 14</span><strong>Forest Green theme</strong></figcaption></figure>
+          <figure class="screenshot-card card"><button class="screenshot-open" type="button" aria-label="Enlarge screenshot 10: Strawberry Milk theme"><img src="assets/proposal-studio/screenshot-10.png" alt="Proposal Studio Strawberry Milk theme" loading="lazy" decoding="async"></button><figcaption><span>10 / 14</span><strong>Strawberry Milk theme</strong></figcaption></figure>
+          <figure class="screenshot-card card"><button class="screenshot-open" type="button" aria-label="Enlarge screenshot 11: Saffron Yellow theme"><img src="assets/proposal-studio/screenshot-11.png" alt="Proposal Studio Saffron Yellow theme" loading="lazy" decoding="async"></button><figcaption><span>11 / 14</span><strong>Saffron Yellow theme</strong></figcaption></figure>
+          <figure class="screenshot-card card"><button class="screenshot-open" type="button" aria-label="Enlarge screenshot 12: Lilac Mist theme"><img src="assets/proposal-studio/screenshot-12.png" alt="Proposal Studio Lilac Mist theme" loading="lazy" decoding="async"></button><figcaption><span>12 / 14</span><strong>Lilac Mist theme</strong></figcaption></figure>
+          <figure class="screenshot-card card"><button class="screenshot-open" type="button" aria-label="Enlarge screenshot 13: Expanded AI usage details"><img src="assets/proposal-studio/screenshot-13.png" alt="Expanded provider-reported AI usage details" loading="lazy" decoding="async"></button><figcaption><span>13 / 14</span><strong>Provider usage details</strong></figcaption></figure>
+          <figure class="screenshot-card card"><button class="screenshot-open" type="button" aria-label="Enlarge screenshot 14: Confirm recovery restore"><img src="assets/proposal-studio/screenshot-14.png" alt="Confirmation before restoring the saved page" loading="lazy" decoding="async"></button><figcaption><span>14 / 14</span><strong>Confirm a recovery restore</strong></figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap section-block proposal-details-grid" aria-label="Requirements and data handling">
+      <article class="card proposal-details-card">
+        <p class="kicker">WHAT YOU NEED</p><h2>Works with your configured AI setup.</h2>
+        <div class="proposal-requirements"><div><strong>WordPress</strong><span>7.0 or later</span></div><div><strong>PHP</strong><span>7.4 or later</span></div><div><strong>Bricks Builder</strong><span>2.4 or later</span></div><div><strong>Bricks abilities</strong><span>get-page-elements, set-page-elements, and get-element-schema</span></div><div><strong>AI provider</strong><span>A compatible model configured through WordPress Settings → Connectors</span></div></div>
+      </article>
+      <article class="card proposal-details-card proposal-data-card">
+        <p class="kicker">PROVIDER DATA</p><h2>Your prompt goes through your Connector.</h2>
+        <p>The selected AI provider receives your prompt, saved Bricks content, design context, and any attached reference image. Proposal Studio does not manage API keys or send this data to MJC Designs. Check your provider's terms, privacy, and pricing before use.</p>
+        <p class="proposal-small-note">Private previews require a signed-in user who can edit the source page. See the plugin's documentation for data retention and privacy details after public release.</p>
+      </article>
+    </section>
+
+    <section class="wrap section-block proposal-faq" aria-labelledby="proposal-faq-title">
+      <div class="section-title"><div><p class="kicker">GOOD TO KNOW</p><h2 id="proposal-faq-title">Before you try it.</h2></div></div>
+      <details><summary>Can I install Proposal Studio now?</summary><p>Not yet. Version 1.0.0 is still under WordPress.org review. This page will be updated with availability details after review is complete.</p></details>
+      <details><summary>Does generating a proposal change my Bricks page?</summary><p>No. Generation creates a private preview. The saved page changes only after you review and confirm Apply.</p></details>
+      <details><summary>What happens if I have unsaved changes in Bricks?</summary><p>Capture reads the latest version saved in WordPress and excludes unsaved editor changes. Save first, then capture. After applying, refresh Bricks manually before continuing so the editor loads the saved result.</p></details>
+      <details><summary>Does it support arbitrary custom code?</summary><p>No. Proposals use registered native Bricks elements and controls. The plugin does not author arbitrary PHP, JavaScript, Custom CSS, or custom attributes.</p></details>
+    </section>
+
+    <section class="wrap proposal-closing">
+      <div><p class="kicker">COMING SOON</p><h2>Proposal Studio is in review.</h2><p>Check back here for public availability after the WordPress.org review is complete.</p></div>
+      <a class="button button-primary" href="index.html#top">Explore the Design Assistant <span aria-hidden="true">↗</span></a>
+    </section>
+  </main>
+
+  <dialog class="screenshot-dialog" aria-label="Enlarged screenshot">
+    <div class="dialog-top"><span class="dialog-count"></span><button class="dialog-close" type="button" aria-label="Close enlarged screenshot">×</button></div>
+    <div class="dialog-image-wrap"><button class="dialog-arrow dialog-prev" type="button" aria-label="Previous screenshot">‹</button><img class="dialog-image" alt=""><button class="dialog-arrow dialog-next" type="button" aria-label="Next screenshot">›</button></div>
+    <p class="dialog-caption"></p>
+  </dialog>
+
+  <footer class="site-footer"><div class="wrap footer-inner"><div><a class="footer-brand" href="index.html#top"><img src="assets/brand-icon.svg" alt="" width="32" height="32"><strong>MJC Designs AI</strong></a><p>Thoughtful tools for Bricks workflows.</p></div><div class="footer-links"><a href="index.html#top">Design Assistant <span aria-hidden="true">↗</span></a><a href="https://www.youtube.com/@MJCDesignsAIDesignAssistant" target="_blank" rel="noopener noreferrer">YouTube tutorials <span aria-hidden="true">↗</span></a><a href="https://github.com/mjcdesigns/mjcdesigns-ai-design-assistant-site" target="_blank" rel="noopener noreferrer">Website source <span aria-hidden="true">↗</span></a></div></div><div class="wrap footer-bottom"><small>MJC Designs AI Proposal Studio is an independent project and is not affiliated with or endorsed by Bricks Builder or its developers.</small><small>© <span id="year">2026</span> MJC Designs</small></div></footer>
+</body>
+</html>
