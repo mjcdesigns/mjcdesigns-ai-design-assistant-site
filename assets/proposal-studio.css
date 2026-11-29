@@ -141,6 +141,41 @@
   box-shadow: 0 0 0 2px #c9baff;
 }
 
+.proposal-history-caption {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  clip-path: inset(50%);
+}
+
+.proposal-history-table {
+  min-width: 1050px;
+}
+
+.proposal-history-status {
+  color: #cfc3eb;
+}
+
+.proposal-history-status > span {
+  display: block;
+}
+
+.proposal-history-status .proposal-history-coming-soon {
+  width: fit-content;
+  margin-bottom: 6px;
+  padding: 4px 7px;
+  border-radius: 999px;
+  background: #3a2d50;
+  color: #e2d7ff;
+  font-size: 9px;
+  font-weight: 750;
+  line-height: 1.35;
+}
+
 .proposal-intro-grid {
   display: grid;
   grid-template-columns: 1.4fr .8fr;
