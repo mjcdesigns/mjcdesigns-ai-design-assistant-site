@@ -3,6 +3,10 @@
   font-weight: 750;
 }
 
+.proposal-studio-page .proposal-hero {
+  padding-bottom: 48px;
+}
+
 .proposal-studio-page .proposal-hero .hero-content.wrap {
   min-height: 460px;
 }
@@ -123,6 +127,15 @@
   right: 4%;
   color: #ded2ff;
   font-size: 27px;
+}
+
+.proposal-studio-page .card {
+  transition: box-shadow .3s ease 0s;
+}
+
+.proposal-studio-page .card:hover,
+.proposal-studio-page .card:focus-within {
+  box-shadow: 0 0 0 2px #c9baff;
 }
 
 .proposal-intro-grid {
