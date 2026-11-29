@@ -129,12 +129,15 @@
   font-size: 27px;
 }
 
-.proposal-studio-page .card {
+.proposal-studio-page .proposal-workflow-grid .card,
+.proposal-studio-page .proposal-feature-grid .card {
   transition: box-shadow .3s ease 0s;
 }
 
-.proposal-studio-page .card:hover,
-.proposal-studio-page .card:focus-within {
+.proposal-studio-page .proposal-workflow-grid .card:hover,
+.proposal-studio-page .proposal-workflow-grid .card:focus-within,
+.proposal-studio-page .proposal-feature-grid .card:hover,
+.proposal-studio-page .proposal-feature-grid .card:focus-within {
   box-shadow: 0 0 0 2px #c9baff;
 }
 
