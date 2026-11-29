@@ -21,10 +21,10 @@
       </a>
       <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="primary-nav"><span></span><span></span><span></span></button>
       <nav id="primary-nav" class="primary-nav" aria-label="Main navigation">
-        <a href="index.html#about">About</a>
-        <details class="nav-dropdown"><summary>Explore</summary><div class="nav-dropdown-menu"><a href="index.html#workspaces">Workspaces</a><a href="index.html#color-themes">Color themes</a><a href="index.html#screenshots">Workspace screenshots</a><a href="index.html#quick-start">Quick start</a></div></details>
-        <details class="nav-dropdown"><summary>Features</summary><div class="nav-dropdown-menu"><a href="index.html#page-seo">Page SEO</a><a href="index.html#style-manager">Style Manager</a><a href="index.html#design-templates">Design Templates Manager</a><a href="index.html#capabilities">Capabilities</a></div></details>
-        <details class="nav-dropdown"><summary>Learn</summary><div class="nav-dropdown-menu"><a href="index.html#tutorials">Tutorials</a><a href="index.html#history">Version history</a><a href="index.html#faq">FAQ</a></div></details>
+        <a href="#about">About</a>
+        <details class="nav-dropdown"><summary>Explore</summary><div class="nav-dropdown-menu"><a href="#workflow">Workflow</a><a href="#screenshots">Screenshots</a><a href="#requirements">Requirements</a></div></details>
+        <details class="nav-dropdown"><summary>Features</summary><div class="nav-dropdown-menu"><a href="#proposal-features">Review features</a><a href="#bricks-abilities">Supported Bricks AI abilities</a></div></details>
+        <details class="nav-dropdown"><summary>Learn</summary><div class="nav-dropdown-menu"><a href="#proposal-faq">FAQ</a></div></details>
         <div class="nav-ctas"><a class="nav-button" href="https://wordpress.org/plugins/mjcdesigns-ai-design-assistant-bricks/" target="_blank" rel="noopener noreferrer">Design Assistant <span aria-hidden="true">↗</span></a><a class="nav-button nav-button-proposal nav-current" href="proposal-studio.html" aria-current="page">AI Proposal Studio <span aria-hidden="true">↗</span></a></div>
       </nav>
     </div>
@@ -51,7 +51,7 @@
       </div>
     </section>
 
-    <section class="wrap proposal-intro-grid" aria-label="About Proposal Studio">
+    <section class="wrap proposal-intro-grid" id="about" aria-label="About Proposal Studio">
       <article class="card proposal-intro-main">
         <p class="kicker">A REVIEW-FIRST BRICKS WORKFLOW</p>
         <h2>From saved page to considered change.</h2>
@@ -75,7 +75,7 @@
       <p class="proposal-note"><strong>Generating does not edit the saved page.</strong> Applying is a separate, confirmed action. When the saved design changes before apply, Proposal Studio checks for that mismatch and asks how you want to continue.</p>
     </section>
 
-    <section class="wrap section-block" aria-labelledby="proposal-features-title">
+    <section class="wrap section-block" id="proposal-features" aria-labelledby="proposal-features-title">
       <div class="section-title"><div><p class="kicker">MADE FOR CAREFUL ITERATION</p><h2 id="proposal-features-title">Useful context. Clear safeguards.</h2><p>Tools that help you understand a proposal before it reaches the saved design.</p></div></div>
       <div class="proposal-feature-grid">
         <article class="card"><span class="card-icon" aria-hidden="true">⌕</span><h3>See what changed</h3><p>Change Review compares the saved source snapshot with the proposed design. Filter changes by category and expand grouped setting details.</p></article>
@@ -110,7 +110,7 @@
       </div>
     </section>
 
-    <section class="wrap section-block proposal-details-grid" aria-label="Requirements and data handling">
+    <section class="wrap section-block proposal-details-grid" id="requirements" aria-label="Requirements and data handling">
       <article class="card proposal-details-card">
         <p class="kicker">WHAT YOU NEED</p><h2>Works with your configured AI setup.</h2>
         <div class="proposal-requirements"><div><strong>WordPress</strong><span>7.0 or later</span></div><div><strong>PHP</strong><span>7.4 or later</span></div><div><strong>Bricks Builder</strong><span>2.4 or later</span></div><div><strong>Bricks abilities</strong><span>get-page-elements, set-page-elements, and get-element-schema</span></div><div><strong>AI provider</strong><span>A compatible model configured through WordPress Settings → Connectors</span></div></div>
@@ -122,12 +122,49 @@
       </article>
     </section>
 
+    <section class="wrap section-block proposal-abilities-section" id="bricks-abilities" aria-labelledby="proposal-abilities-title">
+      <div class="section-title"><div><p class="kicker">BRICKS INTEGRATION</p><h2 id="proposal-abilities-title">Supported Bricks AI abilities.</h2><p>Three required abilities capture, validate, and apply saved page elements. Optional read abilities add context when enabled.</p></div></div>
+      <div class="proposal-abilities-table-wrap" role="region" aria-label="Supported Bricks AI abilities table" tabindex="0">
+        <table class="proposal-abilities-table">
+          <thead><tr><th scope="col">Bricks category</th><th scope="col">Ability</th><th scope="col">Use</th><th scope="col">Purpose</th></tr></thead>
+          <tbody>
+            <tr><td>Breakpoints</td><td><code>bricks/list-breakpoints</code></td><td><span class="ability-badge">Optional</span></td><td>Reads responsive breakpoints for proposal layout and validation.</td></tr>
+            <tr><td>Design system</td><td><code>bricks/get-design-context</code></td><td><span class="ability-badge">Optional</span></td><td>Reads a short design-system overview when more specific design abilities do not provide a usable brief.</td></tr>
+            <tr><td>Design system</td><td><code>bricks/list-color-palettes</code></td><td><span class="ability-badge">Optional</span></td><td>Reads existing palette colors for visual guidance.</td></tr>
+            <tr><td>Design system</td><td><code>bricks/list-global-variables</code></td><td><span class="ability-badge">Optional</span></td><td>Reads existing color, spacing, and typography variables.</td></tr>
+            <tr><td>Design system</td><td><code>bricks/list-global-classes</code></td><td><span class="ability-badge">Optional</span></td><td>Reads reusable class names and selected style values.</td></tr>
+            <tr><td>Design system</td><td><code>bricks/list-components</code></td><td><span class="ability-badge">Optional</span></td><td>Reads summaries of reusable components and their variants.</td></tr>
+            <tr><td>Design system</td><td><code>bricks/get-component</code></td><td><span class="ability-badge is-conditional">When relevant</span></td><td>Reads a component structure when the prompt names that component.</td></tr>
+            <tr><td>Design system</td><td><code>bricks/list-theme-styles</code></td><td><span class="ability-badge">Optional</span></td><td>Lists theme styles and their conditions for design context.</td></tr>
+            <tr><td>Design system</td><td><code>bricks/get-theme-styles</code></td><td><span class="ability-badge">Optional</span></td><td>Reads selected theme style settings for visual guidance.</td></tr>
+            <tr><td>Page elements</td><td><code>bricks/get-page-structure</code></td><td><span class="ability-badge">Optional</span></td><td>Reads a compact outline of the current saved page.</td></tr>
+            <tr><td>Page elements</td><td><code>bricks/get-page-settings</code></td><td><span class="ability-badge">Optional</span></td><td>Reads relevant settings of the current saved page.</td></tr>
+            <tr><td>Page elements</td><td><code>bricks/get-page-elements</code></td><td><span class="ability-badge is-required">Required</span></td><td>Captures saved Bricks element data as the proposal baseline.</td></tr>
+            <tr><td>Page elements</td><td><code>bricks/set-page-elements</code></td><td><span class="ability-badge is-required">Required</span></td><td>Applies a confirmed proposal to the saved page.</td></tr>
+            <tr><td>Bricks reference</td><td><code>bricks/list-element-types</code></td><td><span class="ability-badge">Optional</span></td><td>Lists registered element types available on the site.</td></tr>
+            <tr><td>Bricks reference</td><td><code>bricks/get-element-schema</code></td><td><span class="ability-badge is-required">Required</span></td><td>Reads native element controls to validate proposed edits.</td></tr>
+            <tr><td>Bricks reference</td><td><code>bricks/list-dynamic-data-tags</code></td><td><span class="ability-badge is-conditional">When relevant</span></td><td>Lists valid dynamic tags when the request or page needs them.</td></tr>
+            <tr><td>Bricks reference</td><td><code>bricks/list-query-loop-types</code></td><td><span class="ability-badge is-conditional">When relevant</span></td><td>Lists valid query loop types when the request or page needs them.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="proposal-abilities-note">Optional context abilities do not block ordinary proposals. Component details, dynamic tags, and query types are fetched only when relevant. A static blog-card design can use placeholder content; a live post feed needs the enabled query-type ability and a validated Bricks object type. Site enablement does not override WordPress or Bricks user permissions.</p>
+    </section>
+
     <section class="wrap section-block proposal-faq" aria-labelledby="proposal-faq-title">
-      <div class="section-title"><div><p class="kicker">GOOD TO KNOW</p><h2 id="proposal-faq-title">Before you try it.</h2></div></div>
+      <div class="section-title"><div><p class="kicker">PLUGIN FAQ</p><h2 id="proposal-faq-title">Frequently asked questions.</h2><p>Answers based on the Proposal Studio plugin documentation.</p></div></div>
       <details><summary>Can I install Proposal Studio now?</summary><p>Not yet. Version 1.0.0 is still under WordPress.org review. This page will be updated with availability details after review is complete.</p></details>
-      <details><summary>Does generating a proposal change my Bricks page?</summary><p>No. Generation creates a private preview. The saved page changes only after you review and confirm Apply.</p></details>
-      <details><summary>What happens if I have unsaved changes in Bricks?</summary><p>Capture reads the latest version saved in WordPress and excludes unsaved editor changes. Save first, then capture. After applying, refresh Bricks manually before continuing so the editor loads the saved result.</p></details>
-      <details><summary>Does it support arbitrary custom code?</summary><p>No. Proposals use registered native Bricks elements and controls. The plugin does not author arbitrary PHP, JavaScript, Custom CSS, or custom attributes.</p></details>
+      <details><summary>What do I need to get started?</summary><p>Use WordPress 7.0 or later, PHP 7.4 or later, and Bricks 2.4 or later. Configure a provider through WordPress Settings → Connectors, enable the three required Bricks AI abilities shown above, then choose a model.</p></details>
+      <details><summary>Why do I need to capture the latest saved version?</summary><p>Capture excludes unsaved edits. Save in Bricks first, then capture again.</p></details>
+      <details><summary>Does generating a proposal change my page?</summary><p>No. Review the private preview and select Changes to compare designs. Use the category buttons to filter recorded changes; multiple settings changed on one element appear in one expandable entry. Only Apply edits the page. If there are no effective changes, no preview is created.</p></details>
+      <details><summary>How can I use a reference image?</summary><p>Attach one JPG, PNG, or WebP image up to 5 MB with an image-capable model. It guides the design but is not inserted into the page.</p></details>
+      <details><summary>Can I stop a generation?</summary><p>Yes. Stop preserves your prompt, image, and capture. A confirmed stop prevents further calls and proposal saving, but an active provider call may still finish and count toward usage.</p></details>
+      <details><summary>Who can view a preview, and how long is it available?</summary><p>Only the signed-in creator, while they can edit the source document. Previews expire after one hour. Apply or Reject tries to remove them sooner and reports cleanup failures.</p></details>
+      <details><summary>What if I save more changes before applying?</summary><p>Capture and generate again, or explicitly approve overwriting with the reviewed proposal. The plugin checks the saved version and preserves a recovery copy before applying an overwrite.</p></details>
+      <details><summary>What happens after I apply a proposal?</summary><p>Refresh Bricks to load it. One-time restore is available for up to 30 days if the saved page still matches the applied result; refresh again after restoring.</p></details>
+      <details><summary>Is my history saved, and how do I clear it?</summary><p>WordPress keeps up to 100 messages per user and page. If saving chat fails, a notice offers Retry saving chat. Clear data removes your history and private records for the open page without editing the page itself.</p></details>
+      <details><summary>Where can I read error details and AI usage?</summary><p>Open Activity for details. Expand AI usage under a result or error to see request information and provider-reported usage.</p></details>
+      <details><summary>Does AI generation cost money?</summary><p>Possibly. Generation may make several provider requests. Usage shows tokens, not cost; check the selected provider’s pricing.</p></details>
     </section>
 
     <section class="wrap proposal-closing">
