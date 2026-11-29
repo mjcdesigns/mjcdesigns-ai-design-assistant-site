@@ -4,19 +4,20 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#17151c">
+  <meta name="color-scheme" content="dark">
   <meta name="description" content="MJC Designs AI Proposal Studio is a focused prompt and proposal tool for Bricks Builder, with private previews and review before applying.">
   <title>MJC Designs AI Proposal Studio · Coming Soon</title>
   <link rel="icon" type="image/svg+xml" href="assets/brand-icon.svg">
-  <link rel="stylesheet" href="assets/styles.css?v=proposal-studio-product-selector-1">
-  <link rel="stylesheet" href="assets/proposal-studio.css?v=1">
-  <script src="assets/site.js" defer></script>
+  <link rel="stylesheet" href="assets/styles.css?v=modern-accessibility-performance-1">
+  <link rel="stylesheet" href="assets/proposal-studio.css?v=modern-accessibility-performance-1">
+  <script src="assets/site.js?v=modern-accessibility-performance-1" defer></script>
 </head>
 <body class="proposal-studio-page">
   <a class="skip-link" href="#main">Skip to content</a>
   <header class="site-header">
     <div class="header-inner">
       <a class="brand" href="index.html#top" aria-label="MJC Designs AI home">
-        <picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/brand-icon.svg"><img src="assets/mjc-designs-ai-icon-animated.gif" alt="" width="42" height="42"></picture>
+        <picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/brand-icon.svg"><img src="assets/mjc-designs-ai-icon-animated.gif" alt="" width="42" height="42" decoding="async" fetchpriority="low"></picture>
         <span><strong>MJC Designs <span class="brand-ai">AI</span></strong><small>PROPOSAL STUDIO FOR BRICKS</small></span>
       </a>
       <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="primary-nav"><span></span><span></span><span></span></button>
@@ -151,7 +152,7 @@
       <p class="proposal-abilities-note">Optional context abilities do not block ordinary proposals. Component details, dynamic tags, and query types are fetched only when relevant. A static blog-card design can use placeholder content; a live post feed needs the enabled query-type ability and a validated Bricks object type. Site enablement does not override WordPress or Bricks user permissions.</p>
     </section>
 
-    <section class="wrap section-block proposal-faq" aria-labelledby="proposal-faq-title">
+    <section class="wrap section-block proposal-faq" id="proposal-faq" aria-labelledby="proposal-faq-title">
       <div class="section-title"><div><p class="kicker">PLUGIN FAQ</p><h2 id="proposal-faq-title">Frequently asked questions.</h2><p>Answers based on the Proposal Studio plugin documentation.</p></div></div>
       <details><summary>Can I install Proposal Studio now?</summary><p>Not yet. Version 1.0.0 is still under WordPress.org review. This page will be updated with availability details after review is complete.</p></details>
       <details><summary>What do I need to get started?</summary><p>Use WordPress 7.0 or later, PHP 7.4 or later, and Bricks 2.4 or later. Configure a provider through WordPress Settings → Connectors, enable the three required Bricks AI abilities shown above, then choose a model.</p></details>
@@ -173,10 +174,10 @@
     </section>
   </main>
 
-  <dialog class="screenshot-dialog" aria-label="Enlarged screenshot">
-    <div class="dialog-top"><span class="dialog-count"></span><button class="dialog-close" type="button" aria-label="Close enlarged screenshot">×</button></div>
+  <dialog class="screenshot-dialog" aria-label="Enlarged screenshot" aria-describedby="dialog-caption">
+    <div class="dialog-top"><span class="dialog-count" aria-live="polite" aria-atomic="true"></span><button class="dialog-close" type="button" aria-label="Close enlarged screenshot">×</button></div>
     <div class="dialog-image-wrap"><button class="dialog-arrow dialog-prev" type="button" aria-label="Previous screenshot">‹</button><img class="dialog-image" alt=""><button class="dialog-arrow dialog-next" type="button" aria-label="Next screenshot">›</button></div>
-    <p class="dialog-caption"></p>
+    <p class="dialog-caption" id="dialog-caption" aria-live="polite" aria-atomic="true"></p>
   </dialog>
 
   <footer class="site-footer"><div class="wrap footer-inner"><div><a class="footer-brand" href="index.html#top"><img src="assets/brand-icon.svg" alt="" width="32" height="32"><strong>MJC Designs AI</strong></a><p>Thoughtful tools for Bricks workflows.</p></div><div class="footer-links"><a href="index.html#top">Design Assistant <span aria-hidden="true">↗</span></a><a href="https://www.youtube.com/@MJCDesignsAIDesignAssistant" target="_blank" rel="noopener noreferrer">YouTube tutorials <span aria-hidden="true">↗</span></a><a href="https://github.com/mjcdesigns/mjcdesigns-ai-design-assistant-site" target="_blank" rel="noopener noreferrer">Website source <span aria-hidden="true">↗</span></a></div></div><div class="wrap footer-bottom"><small>MJC Designs AI Proposal Studio is an independent project and is not affiliated with or endorsed by Bricks Builder or its developers.</small><small>© <span id="year">2026</span> MJC Designs</small></div></footer>

@@ -11,7 +11,7 @@ An informational website for MJC Designs' free, open-source WordPress plugins. T
 
 ## Update the site
 
-For the Proposal Studio preview page, replace `index.html`, `README.md`, and `assets/styles.css`, then add or replace `proposal-studio.html`, `assets/proposal-studio.css`, and the complete `assets/proposal-studio/` screenshot folder. Keep the folder paths. GitHub Pages will publish the update after the commit.
+For the Proposal Studio pages and shared navigation, replace `index.html`, `proposal-studio.html`, `README.md`, `assets/styles.css`, `assets/proposal-studio.css`, and `assets/site.js`; add or replace the complete `assets/proposal-studio/` screenshot folder. Keep the folder paths. GitHub Pages will publish the update after the commit.
 
 The animated GIF in `assets/` is the plugin icon. The static SVG icon appears for visitors who prefer reduced motion.
 
