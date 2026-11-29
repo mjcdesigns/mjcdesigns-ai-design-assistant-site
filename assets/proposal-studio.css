@@ -4,13 +4,23 @@
 }
 
 .proposal-studio-page .proposal-hero {
-  padding-bottom: 48px;
+  padding-bottom: 80px;
   background: linear-gradient(130deg, #17151c,#292137 58%,#5f41b0);
 }
 
 .proposal-studio-page .proposal-hero .hero-content.wrap {
   min-height: 460px;
   grid-template-columns: 1fr 1fr;
+}
+
+.proposal-hero .hero-copy {
+  max-width: 540px;
+}
+
+.proposal-hero .hero-intro {
+  max-width: 680px;
+  font-size: 18px;
+  line-height: 1.65;
 }
 
 .proposal-status {
@@ -63,21 +73,21 @@
   position: absolute;
   z-index: 2;
   bottom: -210px;
-  left: -40px;
+  left: -90px;
   display: flex;
-  width: min(500px, 100%);
+  width: min(540px, 100%);
   flex-direction: column;
-  gap: 15px;
-  padding: 26px;
+  gap: 18px;
+  padding: 36px;
   border-radius: 18px;
   background: linear-gradient(145deg, #282039, #18171e 78%);
   box-shadow: 0 24px 60px #0b071b66;
 }
 
 .proposal-hero-card .card-icon {
-  width: 43px;
-  height: 43px;
-  font-size: 20px;
+  width: 50px;
+  height: 50px;
+  font-size: 22px;
 }
 
 .proposal-hero-card-label {
@@ -88,7 +98,7 @@
 }
 
 .proposal-hero-card > strong {
-  font-size: 25px;
+  font-size: 28px;
   letter-spacing: -.035em;
 }
 
@@ -510,6 +520,10 @@
 }
 
 @media (max-width: 1020px) {
+  .proposal-studio-page .proposal-hero {
+    padding-bottom: 80px;
+  }
+
   .proposal-studio-page .proposal-hero .hero-content.wrap {
     min-height: 0;
     grid-template-columns: 1fr;
@@ -536,7 +550,7 @@
   .proposal-hero-card {
     position: relative;
     inset: auto;
-    width: min(500px, 100%);
+    width: min(540px, 100%);
   }
 
   .proposal-intro-grid,
@@ -549,9 +563,28 @@
   }
 }
 
+@media (max-width: 900px) {
+  .proposal-studio-page .proposal-hero {
+    padding-bottom: 48px;
+  }
+}
+
 @media (max-width: 800px) {
+  .proposal-studio-page .proposal-hero {
+    padding-bottom: 37px;
+  }
+
   .proposal-studio-page .proposal-hero .hero-content.wrap {
     min-height: 0;
+  }
+
+  .proposal-hero .hero-copy {
+    max-width: none;
+  }
+
+  .proposal-hero .hero-intro {
+    font-size: 16px;
+    line-height: 1.6;
   }
 
   .proposal-status {
@@ -561,8 +594,8 @@
   }
 
   .proposal-hero-card {
-    width: min(430px, 100%);
-    padding: 20px;
+    width: min(540px, 100%);
+    padding: 24px;
   }
 
   .proposal-intro-grid .card,
