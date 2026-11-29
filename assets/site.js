@@ -33,6 +33,32 @@ navigation?.querySelectorAll('a').forEach((link) => {
 const year = document.querySelector('#year');
 if (year) year.textContent = new Date().getFullYear();
 
+const backToTop = document.createElement('button');
+backToTop.className = 'back-to-top';
+backToTop.type = 'button';
+backToTop.setAttribute('aria-label', 'Back to top');
+backToTop.title = 'Back to top';
+backToTop.innerHTML = '<span aria-hidden="true">↑</span>';
+backToTop.hidden = true;
+document.body.append(backToTop);
+
+let backToTopFrame = 0;
+function updateBackToTopVisibility() {
+  backToTopFrame = 0;
+  backToTop.hidden = window.scrollY < 420;
+}
+
+window.addEventListener('scroll', () => {
+  if (backToTopFrame) return;
+  backToTopFrame = window.requestAnimationFrame(updateBackToTopVisibility);
+}, { passive: true });
+updateBackToTopVisibility();
+
+backToTop.addEventListener('click', () => {
+  const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  window.scrollTo({ top: 0, behavior: reducedMotion ? 'auto' : 'smooth' });
+});
+
 const screenshotDialog = document.querySelector('.screenshot-dialog');
 const dialogImage = screenshotDialog?.querySelector('.dialog-image');
 const dialogCaption = screenshotDialog?.querySelector('.dialog-caption');
