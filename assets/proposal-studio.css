@@ -9,6 +9,7 @@
 
 .proposal-studio-page .proposal-hero .hero-content.wrap {
   min-height: 460px;
+  grid-template-columns: 1fr 1fr;
 }
 
 .proposal-status {
@@ -40,8 +41,8 @@
 .proposal-hero-visual {
   position: relative;
   display: grid;
-  width: min(700px, calc(100% + 88px));
-  min-height: 470px;
+  width: min(700px, 100%);
+  aspect-ratio: 16 / 9;
   justify-self: end;
   place-items: center;
   overflow: hidden;
@@ -50,30 +51,22 @@
   box-shadow: 0 28px 64px #0b071b55;
 }
 
-.proposal-hero-visual::after {
-  position: absolute;
-  z-index: 1;
-  inset: 0;
-  background: linear-gradient(125deg, #100d18a6, #19152270 50%, #33244955);
-  content: "";
-  pointer-events: none;
-}
-
 .proposal-hero-screenshot {
   position: absolute;
-  inset: 50% auto auto 50%;
+  inset: 0;
   display: block;
   width: 100%;
   height: 100%;
   object-fit: contain;
-  transform: translate(-50%, -50%);
 }
 
 .proposal-hero-card {
-  position: relative;
+  position: absolute;
   z-index: 2;
+  bottom: 0;
+  left: 0;
   display: flex;
-  width: min(390px, 100%);
+  width: min(430px, calc(100% - 28px));
   flex-direction: column;
   gap: 15px;
   padding: 26px;
@@ -138,15 +131,6 @@
   background: #315440;
   color: #9fe4b8;
   font-size: 12px;
-}
-
-.proposal-sparkle {
-  position: absolute;
-  z-index: 3;
-  top: 22px;
-  right: 4%;
-  color: #ded2ff;
-  font-size: 27px;
 }
 
 .proposal-studio-page .proposal-workflow-grid .card,
@@ -527,6 +511,10 @@
 }
 
 @media (max-width: 900px) {
+  .proposal-studio-page .proposal-hero .hero-content.wrap {
+    grid-template-columns: 1fr;
+  }
+
   .proposal-hero-visual {
     width: 100%;
   }
@@ -554,12 +542,13 @@
 
   .proposal-hero-visual {
     width: 100%;
-    min-height: 360px;
+    min-height: 400px;
+    aspect-ratio: auto;
     margin: 0 0 8px;
   }
 
   .proposal-hero-card {
-    width: min(360px, calc(100% - 28px));
+    width: min(430px, 82%);
     padding: 20px;
   }
 
