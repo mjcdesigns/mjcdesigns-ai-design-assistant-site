@@ -10,17 +10,19 @@
 
 .proposal-studio-page .proposal-hero .hero-content.wrap {
   min-height: 460px;
+  width: min(1400px, calc(100% - 48px));
   grid-template-columns: 1fr 1fr;
 }
 
 .proposal-hero .hero-copy {
-  max-width: 540px;
+  max-width: min(600px, calc(50vw - 104px));
 }
 
 .proposal-hero .hero-intro {
   max-width: 680px;
-  font-size: 18px;
-  line-height: 1.65;
+  width: 100%;
+  font-size: 15px;
+  line-height: 1.7;
 }
 
 .proposal-status {
@@ -526,7 +528,12 @@
 
   .proposal-studio-page .proposal-hero .hero-content.wrap {
     min-height: 0;
+    width: min(1240px, calc(100% - 48px));
     grid-template-columns: 1fr;
+  }
+
+  .proposal-hero .hero-copy {
+    max-width: none;
   }
 
   .proposal-hero-visual {
@@ -576,15 +583,11 @@
 
   .proposal-studio-page .proposal-hero .hero-content.wrap {
     min-height: 0;
-  }
-
-  .proposal-hero .hero-copy {
-    max-width: none;
+    width: min(1240px, calc(100% - 32px));
   }
 
   .proposal-hero .hero-intro {
-    font-size: 16px;
-    line-height: 1.6;
+    font-size: 13px;
   }
 
   .proposal-status {
