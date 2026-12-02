@@ -15,12 +15,23 @@ if (window.gsap && window.ScrollTrigger && !motionPreference.matches) {
   }
 
   document.querySelectorAll('.section-block').forEach((section) => {
-    const revealItems = section.querySelectorAll(':scope > .section-title, :scope > .section-intro, :scope > .card-grid > *, :scope > .screenshot-group, :scope > .video-section, :scope > .history-table-wrap, :scope > .faq-list > *');
-    if (!revealItems.length) return;
-    gsap.from(revealItems, {
-      autoAlpha: 0, y: 18, duration: 0.55, stagger: 0.07, ease: 'power2.out',
-      clearProps: 'all',
-      scrollTrigger: { trigger: section, start: 'top 84%', once: true }
+    const sectionItems = section.querySelectorAll(':scope > .section-title, :scope > .section-intro, :scope > .screenshot-group, :scope > .video-section, :scope > .history-table-wrap, :scope > .faq-list > *');
+    if (sectionItems.length) {
+      gsap.from(sectionItems, {
+        autoAlpha: 0, y: 18, duration: 0.55, stagger: 0.07, ease: 'power2.out',
+        clearProps: 'all',
+        scrollTrigger: { trigger: section, start: 'top 84%', once: true }
+      });
+    }
+
+    section.querySelectorAll('.workspace-grid, .capability-grid, .review-grid, .content-steps, .style-feature-grid, .proposal-workflow-grid, .proposal-feature-grid, .proposal-intro-grid').forEach((grid) => {
+      const cards = [...grid.children];
+      if (!cards.length) return;
+      gsap.from(cards, {
+        autoAlpha: 0, y: 14, duration: 0.45, stagger: 0.09, ease: 'power2.out',
+        clearProps: 'all',
+        scrollTrigger: { trigger: grid, start: 'top 88%', once: true }
+      });
     });
   });
 
