@@ -10,7 +10,7 @@ if (window.gsap && window.ScrollTrigger && !motionPreference.matches) {
       autoAlpha: 0, y: 18, duration: 0.65, stagger: 0.1, ease: 'power2.out',
       clearProps: 'all'
     });
-    const heroVisual = hero.querySelector('.proposal-hero-visual, .hero-visual');
+    const heroVisual = hero.querySelector('.proposal-hero-visual, .hero-visual, .hero-app-preview');
     if (heroVisual) gsap.from(heroVisual, { autoAlpha: 0, y: 14, duration: 0.75, delay: 0.2, ease: 'power2.out', clearProps: 'all' });
   }
 
