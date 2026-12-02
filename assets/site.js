@@ -1,5 +1,31 @@
 document.documentElement.classList.add('js');
 
+// Motion is an enhancement: all content stays visible if GSAP is unavailable.
+const motionPreference = window.matchMedia('(prefers-reduced-motion: reduce)');
+if (window.gsap && window.ScrollTrigger && !motionPreference.matches) {
+  gsap.registerPlugin(ScrollTrigger);
+  const hero = document.querySelector('.hero-content');
+  if (hero) {
+    gsap.from(hero.querySelectorAll('.hero-copy > *'), {
+      autoAlpha: 0, y: 18, duration: 0.65, stagger: 0.1, ease: 'power2.out',
+      clearProps: 'all'
+    });
+    const heroVisual = hero.querySelector('.proposal-hero-visual, .hero-visual');
+    if (heroVisual) gsap.from(heroVisual, { autoAlpha: 0, y: 14, duration: 0.75, delay: 0.2, ease: 'power2.out', clearProps: 'all' });
+  }
+
+  document.querySelectorAll('.section-block').forEach((section) => {
+    const revealItems = section.querySelectorAll(':scope > .section-title, :scope > .section-intro, :scope > .card-grid > *, :scope > .screenshot-group, :scope > .video-section, :scope > .history-table-wrap, :scope > .faq-list > *');
+    if (!revealItems.length) return;
+    gsap.from(revealItems, {
+      autoAlpha: 0, y: 18, duration: 0.55, stagger: 0.07, ease: 'power2.out',
+      clearProps: 'all',
+      scrollTrigger: { trigger: section, start: 'top 84%', once: true }
+    });
+  });
+
+}
+
 const menuButton = document.querySelector('.menu-toggle');
 const navigation = document.querySelector('#primary-nav');
 const navDropdowns = [...(navigation?.querySelectorAll('.nav-dropdown') ?? [])];
@@ -45,7 +71,11 @@ document.body.append(backToTop);
 let backToTopFrame = 0;
 function updateBackToTopVisibility() {
   backToTopFrame = 0;
+  const wasHidden = backToTop.hidden;
   backToTop.hidden = window.scrollY < 420;
+  if (wasHidden && !backToTop.hidden && window.gsap && !motionPreference.matches) {
+    gsap.fromTo(backToTop, { autoAlpha: 0, y: 10 }, { autoAlpha: 1, y: 0, duration: 0.2, ease: 'power1.out', clearProps: 'all' });
+  }
 }
 
 window.addEventListener('scroll', () => {
