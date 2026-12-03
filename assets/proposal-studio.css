@@ -61,7 +61,7 @@
   bottom: -210px;
   left: -90px;
   display: flex;
-  width: min(540px, 100%);
+  width: min(480px, 100%);
   flex-direction: column;
   gap: 18px;
   padding: 36px;
@@ -542,7 +542,7 @@
   .proposal-hero-card {
     position: relative;
     inset: auto;
-    width: min(540px, 100%);
+    width: min(480px, 100%);
   }
 
   .proposal-intro-grid,
@@ -576,7 +576,7 @@
   }
 
   .proposal-hero-card {
-    width: min(540px, 100%);
+    width: min(480px, 100%);
     padding: 24px;
   }
 
