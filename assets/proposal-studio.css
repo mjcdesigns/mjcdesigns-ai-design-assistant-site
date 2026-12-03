@@ -3,6 +3,10 @@
   font-weight: 750;
 }
 
+/* Match the rounded feature panels used across the companion page. */
+.proposal-hero-card,.proposal-intro-grid .card,.proposal-workflow-grid .card,.proposal-feature-grid .card,.proposal-details-card,.proposal-closing { padding:40px; }
+.proposal-note,.proposal-abilities-note { padding:20px 40px; }
+
 .proposal-studio-page .proposal-hero {
   padding-bottom: 80px;
   background: linear-gradient(130deg, #17151c,#292137 58%,#5f41b0);
