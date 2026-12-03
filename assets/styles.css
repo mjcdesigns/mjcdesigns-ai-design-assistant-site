@@ -509,7 +509,7 @@ code { border-radius:4px; background:#292438; color:#dbcaff; padding:2px 4px; fo
 
 /* Requested text scale and component sizing. */
 body { font-size:14px; }
-#main p:not(.kicker),#main li,#main td,#main th,#main summary { font-size:14px; }
+#main :is(p:not(.kicker),li,td,th,summary):not(.history-table *) { font-size:14px; }
 .card-icon { width:50px; height:50px; font-size:25px; }
 .theme-showcase-copy { padding:40px; }
 .theme-release-extra { padding:20px 40px; }
@@ -526,9 +526,6 @@ body { font-size:14px; }
 .content-steps li > span { width:50px; height:50px; font-size:14px; }
 .requirements strong,.requirements a { font-size:14px; }
 .requirements span { font-size:12px; }
-#main .history-table,#main .history-table :is(th,td,li,summary,span,small,time) { font-size:12px; }
-#main .history-table .history-updates li,#main .history-table .history-updates li span { font-size:12px; }
-#main .history-table .history-date time,#main .history-table .history-date time :is(span,small) { font-size:10px; }
 .card-icon.code-card-icon { font-size:18px; }
 #main .history-table,#main .history-table * { font-size:12px; }
 #main .history-table .history-date time,#main .history-table .history-date time * { font-size:10px; }
