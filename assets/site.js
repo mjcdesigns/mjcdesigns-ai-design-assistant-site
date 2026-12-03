@@ -15,7 +15,7 @@ if (window.gsap && window.ScrollTrigger && !motionPreference.matches) {
   }
 
   document.querySelectorAll('main > section:not(.hero), .tutorial-group').forEach((section) => {
-    const sectionItems = section.querySelectorAll(':scope > .section-title, :scope > .section-intro, :scope > .screenshot-group, :scope > .video-section, :scope > .history-table-wrap, :scope > .faq-list > *, :scope > .theme-showcase, :scope > .alpha-notice, :scope > .limitations, :scope > .closing, :scope > .tutorials, :scope > .video-section');
+    const sectionItems = section.querySelectorAll(':scope > .section-title, :scope > .section-intro, :scope > .screenshot-group, :scope > .video-section, :scope > .history-table-wrap, :scope > .theme-showcase, :scope > .alpha-notice, :scope > .limitations, :scope > .closing, :scope > .tutorials');
     if (sectionItems.length) {
       gsap.from(sectionItems, {
         autoAlpha: 0, y: 18, duration: 0.55, stagger: 0.07, ease: 'power2.out',
@@ -33,6 +33,13 @@ if (window.gsap && window.ScrollTrigger && !motionPreference.matches) {
         scrollTrigger: { trigger: grid, start: 'top 88%', once: true }
       });
     });
+    if (section.classList.contains('proposal-faq')) {
+      gsap.from(section.querySelectorAll(':scope > details'), {
+        autoAlpha: 0, y: 14, duration: 0.45, stagger: 0.09, ease: 'power2.out',
+        clearProps: 'all',
+        scrollTrigger: { trigger: section, start: 'top 88%', once: true }
+      });
+    }
   });
 
 }

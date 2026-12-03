@@ -35,32 +35,6 @@
   line-height: 1.7;
 }
 
-.proposal-status {
-  display: flex;
-  align-items: center;
-  flex-wrap: wrap;
-  gap: 9px 12px;
-  max-width: 680px;
-  margin: 0 0 20px;
-  color: #e7def3;
-  font-size: 12px;
-  line-height: 1.55;
-}
-
-.proposal-status-label {
-  display: inline-flex;
-  align-items: center;
-  min-height: 28px;
-  padding: 4px 11px;
-  border-radius: 999px;
-  background: #c9baff;
-  color: #241b37;
-  font-size: 10px;
-  font-weight: 800;
-  letter-spacing: .06em;
-  text-transform: uppercase;
-}
-
 .proposal-hero-visual {
   position: relative;
   display: block;
@@ -104,8 +78,8 @@
 
 .proposal-hero-card-label {
   color: #c9baff;
-  font-size: 9px;
-  font-weight: 800;
+  font-size: 12px;
+  font-weight: 600;
   letter-spacing: .15em;
 }
 
@@ -120,7 +94,7 @@
   gap: 9px;
   flex-wrap: wrap;
   color: #ddd2f3;
-  font-size: 11px;
+  font-size: 14px;
   font-weight: 700;
 }
 
@@ -140,7 +114,7 @@
   gap: 8px;
   padding-top: 12px;
   color: #c9c2d1;
-  font-size: 11px;
+  font-size: 12px;
 }
 
 .proposal-hero-check span {
@@ -599,12 +573,6 @@
 
   .proposal-hero .hero-intro {
     font-size: 13px;
-  }
-
-  .proposal-status {
-    align-items: flex-start;
-    flex-direction: column;
-    margin-bottom: 16px;
   }
 
   .proposal-hero-card {

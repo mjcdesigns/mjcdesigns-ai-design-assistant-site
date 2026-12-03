@@ -532,3 +532,6 @@ body { font-size:14px; }
 .footer-inner p,.footer-links,.footer-bottom small { font-size:12px; }
 .footer-brand { font-size:18px; }
 .kicker { font-size:12px; font-weight:600; }
+.eyebrow { font-weight:600; }
+.brand strong { font-size:18px; }
+.brand small { font-size:10px; }
