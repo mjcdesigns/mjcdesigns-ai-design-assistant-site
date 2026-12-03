@@ -527,6 +527,8 @@ body { font-size:14px; }
 .requirements strong,.requirements a { font-size:14px; }
 .requirements span { font-size:12px; }
 #main .history-table,#main .history-table :is(th,td,li,summary,span,small,time) { font-size:12px; }
+#main .history-table .history-updates li,#main .history-table .history-updates li span { font-size:12px; }
+#main .history-table .history-date time,#main .history-table .history-date time :is(span,small) { font-size:10px; }
 .footer-inner p,.footer-links,.footer-bottom small { font-size:12px; }
 .footer-brand { font-size:18px; }
 .kicker { font-size:12px; font-weight:600; }
