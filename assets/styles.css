@@ -517,7 +517,7 @@ body { font-size:14px; }
 
 /* Component typography adjustments. */
 .button.button-primary,.button.button-secondary { font-size:12px; }
-#main .hero-meta span { font-size:10px; }
+#main .hero-meta span { font-size:12px; }
 .facts small { font-size:10px; }
 .facts strong { font-size:14px; }
 .flow span,.workspace-card > a,.release-note { font-size:14px; }
@@ -529,6 +529,9 @@ body { font-size:14px; }
 #main .history-table,#main .history-table :is(th,td,li,summary,span,small,time) { font-size:12px; }
 #main .history-table .history-updates li,#main .history-table .history-updates li span { font-size:12px; }
 #main .history-table .history-date time,#main .history-table .history-date time :is(span,small) { font-size:10px; }
+.card-icon.code-card-icon { font-size:18px; }
+#main .history-table,#main .history-table * { font-size:12px; }
+#main .history-table .history-date time,#main .history-table .history-date time * { font-size:10px; }
 .footer-inner p,.footer-links,.footer-bottom small { font-size:12px; }
 .footer-brand { font-size:18px; }
 .kicker { font-size:12px; font-weight:600; }
