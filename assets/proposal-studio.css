@@ -7,6 +7,13 @@
 .proposal-hero-card,.proposal-intro-grid .card,.proposal-workflow-grid .card,.proposal-feature-grid .card,.proposal-details-card,.proposal-closing { padding:40px; }
 .proposal-note,.proposal-abilities-note { padding:20px 40px; }
 
+/* Requested Proposal Studio spacing and type scale. */
+.proposal-intro-main,.proposal-details-card,.proposal-closing { padding:40px; }
+.proposal-workflow-grid .card,.proposal-feature-grid .card { padding:40px; }
+.proposal-note,.proposal-abilities-note { padding:20px 40px; }
+.proposal-step-number { width:50px; height:50px; font-size:14px; }
+.proposal-studio-page #main p:not(.kicker),.proposal-studio-page #main li,.proposal-studio-page #main td,.proposal-studio-page #main th,.proposal-studio-page #main summary { font-size:14px; }
+
 .proposal-studio-page .proposal-hero {
   padding-bottom: 80px;
   background: linear-gradient(130deg, #17151c,#292137 58%,#5f41b0);
