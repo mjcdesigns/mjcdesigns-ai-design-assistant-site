@@ -514,3 +514,19 @@ body { font-size:14px; }
 .theme-showcase-copy { padding:40px; }
 .theme-release-extra { padding:20px 40px; }
 .requirements { padding:40px; }
+
+/* Component typography adjustments. */
+.button.button-primary,.button.button-secondary { font-size:12px; }
+#main .hero-meta span { font-size:10px; }
+.facts small { font-size:10px; }
+.facts strong { font-size:14px; }
+.flow span,.workspace-card > a,.release-note { font-size:14px; }
+.theme-showcase-aside strong,.theme-showcase-aside a,.theme-release-extra a { font-size:14px; }
+.content-lead-aside strong,.content-lead-aside span,.seo-fields span,.content-note { font-size:14px; }
+.content-steps li > span { width:50px; height:50px; font-size:14px; }
+.requirements strong,.requirements a { font-size:14px; }
+.requirements span { font-size:12px; }
+#main .history-table,#main .history-table :is(th,td,li,summary,span,small,time) { font-size:12px; }
+.footer-inner p,.footer-links,.footer-bottom small { font-size:12px; }
+.footer-brand { font-size:18px; }
+.kicker { font-size:12px; font-weight:600; }

@@ -650,3 +650,7 @@
     width: 100%;
   }
 }
+
+/* Keep panel padding consistent after the responsive rules above. */
+.proposal-hero-card,.proposal-intro-grid .card,.proposal-workflow-grid .card,.proposal-feature-grid .card,.proposal-details-card,.proposal-closing { padding:40px; }
+.proposal-note,.proposal-abilities-note { padding:20px 40px; }
